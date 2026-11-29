@@ -33,6 +33,10 @@
 ![Qwen](https://raw.githubusercontent.com/Bread11YT/badges/main/badges/with-icon/ai/qwen.svg)
 ![Gemini](https://raw.githubusercontent.com/Bread11YT/badges/main/badges/with-icon/ai/gemini.svg)
 ![DeepSeek](https://raw.githubusercontent.com/Bread11YT/badges/main/badges/with-icon/ai/deepseek.svg)
+![Russian](https://raw.githubusercontent.com/Bread11YT/badges/main/badges/with-icon/world-languages/russian.svg)
+![English](https://raw.githubusercontent.com/Bread11YT/badges/main/badges/with-icon/world-languages/english.svg)
+![Minecraft](https://raw.githubusercontent.com/Bread11YT/badges/main/badges/with-icon/games/minecraft.svg)
+![Roblox](https://raw.githubusercontent.com/Bread11YT/badges/main/badges/with-icon/games/roblox.svg)
 
 </div>
 
