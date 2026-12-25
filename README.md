@@ -21,6 +21,7 @@
 ![Android Studio](https://raw.githubusercontent.com/Bread11YT/badges/main/badges/with-icon/mobile/android-studio.svg)
 ![Pygame](https://raw.githubusercontent.com/Bread11YT/badges/main/badges/with-icon/engines/pygame.svg)
 ![GitHub](https://raw.githubusercontent.com/Bread11YT/badges/main/badges/colors/111827/with-icon/tools/github.svg)
+![Blender](https://raw.githubusercontent.com/Bread11YT/badges/main/badges/with-icon/games/blender.svg)
 ![GitLab](https://raw.githubusercontent.com/Bread11YT/badges/main/badges/colors/111827/with-icon/tools/gitlab.svg)
 ![Cloudflare](https://raw.githubusercontent.com/Bread11YT/badges/main/badges/with-icon/tools/cloudflare.svg)
 ![itch.io](https://raw.githubusercontent.com/Bread11YT/badges/main/badges/with-icon/games/itch.svg)
